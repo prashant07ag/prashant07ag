@@ -55,8 +55,6 @@ I build fast, accessible web products with **Next.js, React and JavaScript**, an
 |---|---|---|
 | **StashRoom**: Drive-style cloud file storage with Google sign-in, upload, download and in-browser preview | Next.js, Tailwind CSS, Supabase, Firebase Auth | [Live](https://stash-room.vercel.app/) |
 | **Bookstore**: MERN app with search, browse and book management over REST APIs | React, Node.js, Express, MongoDB | [Live](https://book-store-inventory-site.vercel.app/) |
-| **Godrej Capital** (work, project lead) | AEM, Edge Delivery Services, JavaScript | [Site](https://www.godrejcapital.com/) |
-| **ITC Hotels** (work) | AEM, Edge Delivery Services, JavaScript | [Site](https://www.itchotels.com/in/en) |
 
 <hr/>
 
